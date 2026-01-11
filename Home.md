@@ -1,0 +1,1 @@
+Welcome to the Unicode Characters wiki!
